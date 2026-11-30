@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "distillkit"
 description = "Tools for online and offline distillation of large language models."
-version = "1.0.0"
+version = "1.0.0+flash.1"
 authors = [
     { name = "Charles Goddard", email = "charles@arcee.ai" },
     { name = "Lucas Atkins", email = "lucas@arcee.ai" },
@@ -13,7 +13,7 @@ authors = [
 requires-python = ">=3.10"
 dependencies = [
     "trl~=0.25.1",
-    "accelerate~=1.11.0",
+    "accelerate>=1.15.0,<1.16.0",
     "transformers>=4.50.3",
     "datasets>=3.5.0",
     "pydantic~=2.12.4",
@@ -35,7 +35,8 @@ capture = [
 ]
 
 [project.urls]
-repository = "https://github.com/arcee-ai/distillkit"
+repository = "https://github.com/oimiragieo/DistillKit"
+upstream = "https://github.com/arcee-ai/distillkit"
 
 [tool.setuptools]
 packages = ["distillkit", "distillkit.compression", "distillkit.lossfuncs"]
